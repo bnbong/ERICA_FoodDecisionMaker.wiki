@@ -6,7 +6,8 @@ rating : 평점 (높다/낮다)
 
 #사용된 메소드
 
-***String 형***                                       
+***String 형***                                                                     
+                                       
 getKindString() : return id_str_menukinds 음식 종류를 리턴.                               
 getNameString() : return id_str_restname 음식점 이름을 리턴.                                     
 getExpensive() : return expensive 가격을 리턴.                                      
