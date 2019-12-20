@@ -1,8 +1,8 @@
-id_str_restname : 음식점의 이름
-id_str_menukinds : 음식점에서 파는 음식의 종류 (한식/양식)
-expensive : 가격 (쌈/비쌈)
-distance : 거리 (멀다/멀지 않다)
-rating : 평점 (높다/낮다)
+id_str_restname : 음식점의 이름                                                 
+id_str_menukinds : 음식점에서 파는 음식의 종류 (한식/양식)                                    
+expensive : 가격 (쌈/비쌈)                                             
+distance : 거리 (멀다/멀지 않다)                                               
+rating : 평점 (높다/낮다)                                          
 
 #사용된 메소드
 
